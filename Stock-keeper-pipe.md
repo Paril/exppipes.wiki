@@ -1,0 +1,1 @@
+The Stock Keeper Pipe will attempt to always keep, at most, the count of items specified in the filters in connected inventories. It will search the network for items that match the filter to pull from if it does not have the amount(s) in stock. If the inventory has too many of an item, they will be sent back through the network.
