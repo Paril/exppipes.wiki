@@ -3,11 +3,22 @@ General
  * [Quick start guide](Quick-start-guide)
  * [Filters](Filters)
 
-Pipes
- * [Routing pipe](Routing-pipe)
- * [Provider pipe](Provider-pipe)
- * [Supplier pipe](Supplier-pipe)
- * [Crafting pipe](Crafting-pipe)
+Transport Pipes
+ * [Pipe](Pipe)
+ * [No Insertion Pipe](No-insertion-pipe)
+ * [Counting Pipe](Counting-pipe)
+
+Routing Pipes
+ * [Routing Pipe](Routing-pipe)
+ * [Sequencer Pipe](Sequencer-pipe)
+ * [Request Pipe](Request-pipe)
+ * [Extraction Pipe](Extraction-pipe)
+ * [Stock Keeper Pipe](Stock-keeper-pipe)
+ * [Provider Pipe](Provider-pipe)
+ * [Polymorphic Provider Pipe](Polymorphic-Provider-pipe)
+ * [Crafting Pipe](Crafting-pipe)
+ * [Supplier Pipe](Supplier-pipe)
+ * [Retriever Pipe](Retriever-pipe)
 
 Dev zone
  * [Adding pipes](Adding-pipes)
