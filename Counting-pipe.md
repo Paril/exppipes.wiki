@@ -1,0 +1,1 @@
+This is a pipe that will count the number of items that pass through it. It is mainly for OpenComputers integration.
